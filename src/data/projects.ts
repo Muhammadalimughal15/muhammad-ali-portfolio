@@ -94,5 +94,21 @@ stack: ["HTML5", "CSS3", "JavaScript"],
       height: 800,
     },
   },
+    {
+    id: "matrix-transformation",
+    title: "Matrix Transformation",
+    description:
+      "A web app that shows many matrices and animates how they transform.",
+    stack: ["HTML5", "CSS3", "JavaScript"],
+    icon: "store",
+    liveUrl: "https://matrix-transformation.vercel.app",
+    githubUrl: "https://github.com/Muhammadalimughal15/Matrix-Transformation",
+    image: {
+      src: "/projects/matrix-transformation.png",
+      alt: "Matrix Transformation app jis mein animated matrices nazar aate hain",
+      width: 1280,
+      height: 800,
+    },
+  },
 
 ];
