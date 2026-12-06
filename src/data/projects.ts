@@ -26,8 +26,9 @@ export const projects: Project[] = [
       width: 1280,
       height: 800,
     },
+   
   },
-    {
+  {
     id: "pos-system",
     title: "POS System",
     description:
@@ -35,10 +36,10 @@ export const projects: Project[] = [
     // TODO: sirf wohi technologies likhein jo POS System mein use hui.
     stack: [],
     icon: "store",
-    liveUrl: "",
-    githubUrl: "",
+        liveUrl: "https://pos-system-gray-six.vercel.app/",
+    githubUrl: "https://github.com/Muhammadalimughal15/POS_SYSTEM",
     image: {
-      src: "/projects/pos-system.png",
+      src: "/projects/pos-system.webp",
       alt: "POS System ka main page",
       width: 1280,
       height: 800,
