@@ -14,8 +14,8 @@ export const projects: Project[] = [
     title: "Memorial",
     description:
       "A website that changes its own colors, fonts and style, and lets users add text, audio and video. It organizes the data in a tree and generates a link from it.",
-    // TODO: sirf wohi technologies likhein jo Memorial mein use hui.
-    stack: [],
+   
+    stack: ["Typescript", "React", "TailwindCSS"],
     icon: "store",
     liveUrl: "https://memorial-one-mu.vercel.app/",
     githubUrl: "https://github.com/Muhammadalimughal15/Memorial",
@@ -34,7 +34,7 @@ export const projects: Project[] = [
     description:
       "A Point of Sale management application built to handle sales and everyday store operations.",
     // TODO: sirf wohi technologies likhein jo POS System mein use hui.
-    stack: [],
+    stack: ["React","TailwindCSS"],
     icon: "store",
         liveUrl: "https://pos-system-gray-six.vercel.app/",
     githubUrl: "https://github.com/Muhammadalimughal15/POS_SYSTEM",
@@ -49,14 +49,31 @@ export const projects: Project[] = [
     id: "real-estate",
     title: "Real Estate Website",
     description: "A real estate website for presenting and browsing properties.",
-    // TODO: sirf wohi technologies likhein jo is mein use hui.
-    stack: [],
+   
+    stack: ["React", "TailwindCSS"],
     icon: "store",
     liveUrl: "https://real-estate-seven-bice.vercel.app/",
     githubUrl: "https://github.com/Muhammadalimughal15/Real_Estate",
     image: {
       src: "/projects/real-estate.png",
       alt: "Real estate website ka home page",
+      width: 1280,
+      height: 800,
+    },
+  },
+    {
+    id: "agency-ai",
+    title: "agency.ai",
+ 
+    description: "An agency platform that talks with people about their problems, helps solve them and builds websites for them.",
+
+stack: ["HTML5", "CSS3", "JavaScript"],
+    icon: "store",
+    liveUrl: "https://agency-ai-dun-six.vercel.app/",
+    githubUrl: "https://github.com/Muhammadalimughal15/Agency.ai",
+    image: {
+      src: "/projects/agency-ai.png",
+      alt: "agency.ai ka home page",
       width: 1280,
       height: 800,
     },
