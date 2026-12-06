@@ -39,7 +39,7 @@ export const projects: Project[] = [
         liveUrl: "https://pos-system-gray-six.vercel.app/",
     githubUrl: "https://github.com/Muhammadalimughal15/POS_SYSTEM",
     image: {
-      src: "/projects/pos-system.webp",
+      src: "/projects/pos-system.png",
       alt: "POS System ka main page",
       width: 1280,
       height: 800,
