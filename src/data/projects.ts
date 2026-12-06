@@ -19,6 +19,13 @@ export const projects: Project[] = [
     icon: "store",
     liveUrl: "https://memorial-one-mu.vercel.app/",
     githubUrl: "https://github.com/Muhammadalimughal15/Memorial",
+
+        image: {
+      src: "/projects/memorial.png",
+      alt: "Memorial website ka home page",
+      width: 1280,
+      height: 800,
+    },
   },
   {
     id: "pos-system",
