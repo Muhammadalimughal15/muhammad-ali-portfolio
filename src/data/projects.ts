@@ -45,4 +45,20 @@ export const projects: Project[] = [
       height: 800,
     },
   },
+    {
+    id: "real-estate",
+    title: "Real Estate Website",
+    description: "A real estate website for presenting and browsing properties.",
+    // TODO: sirf wohi technologies likhein jo is mein use hui.
+    stack: [],
+    icon: "store",
+    liveUrl: "https://real-estate-seven-bice.vercel.app/",
+    githubUrl: "https://github.com/Muhammadalimughal15/Real_Estate",
+    image: {
+      src: "/projects/real-estate.png",
+      alt: "Real estate website ka home page",
+      width: 1280,
+      height: 800,
+    },
+  },
 ];
