@@ -57,7 +57,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
             height={project.image.height}
             loading="lazy"
             decoding="async"
-            className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transform-none"
+            className="size-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transform-none"
           />
         ) : (
           <div
