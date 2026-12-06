@@ -78,4 +78,21 @@ stack: ["HTML5", "CSS3", "JavaScript"],
       height: 800,
     },
   },
+    {
+    id: "food-delivery-app",
+    title: "Food Delivery App",
+    description: "A food delivery application for ordering food online.",
+
+    stack: ["React", "TailwindCSS"],
+    icon: "shopping-bag",
+    liveUrl: "https://food-delivery-5moz.vercel.app/",
+    githubUrl: "https://github.com/Muhammadalimughal15/Food-Delivery",
+    image: {
+      src: "/projects/food-delivery-app.png",
+      alt: "Food Delivery App ka home page",
+      width: 1280,
+      height: 800,
+    },
+  },
+
 ];
