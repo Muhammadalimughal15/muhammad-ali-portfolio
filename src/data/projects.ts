@@ -10,14 +10,15 @@ import type { Project } from "../types";
  */
 export const projects: Project[] = [
   {
-    id: "bloom-shop",
-    title: "Bloom Shop",
+    id: "memorial",
+    title: "Memorial",
     description:
-      "A React-based e-commerce application for browsing and shopping products online.",
-    stack: ["React.js"],
-    icon: "shopping-bag",
-    liveUrl: "",
-    githubUrl: "",
+      "A website that changes its own colors, fonts and style, and lets users add text, audio and video. It organizes the data in a tree and generates a link from it.",
+    // TODO: sirf wohi technologies likhein jo Memorial mein use hui.
+    stack: [],
+    icon: "store",
+    liveUrl: "https://memorial-one-mu.vercel.app/",
+    githubUrl: "https://github.com/Muhammadalimughal15/Memorial",
   },
   {
     id: "pos-system",
@@ -26,7 +27,7 @@ export const projects: Project[] = [
       "A Point of Sale management application built to handle sales and everyday store operations.",
     stack: [],
     icon: "store",
-    liveUrl: "",
-    githubUrl: "",
+    liveUrl: "https://pos-system-gray-six.vercel.app/",
+    githubUrl: "https://github.com/Muhammadalimughal15/POS_SYSTEM",
   },
 ];
